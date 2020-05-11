@@ -14,10 +14,15 @@ it is a normal user who will visit our our Website .In this it have two generati
 ***
 2. **Top Level Use Case**
 
-(i) **View Items**: View Items use case could be used by customer as top level use case if customer only wants to find and see some products. This use case could also be used as a part of Make Purchase use case. The separate view case diagram  is added. link:
+(i) **View Items**: View Items use case could be used by customer as top level use case if customer only wants to find and see some products. This use case could also be used as a part of Make Purchase use case. The separate view case diagram wiki  is added. link:
 
 (ii) **Make Purchase**: It include the product that user like and wanted to purchase to fullfill the need .
 
 (iii) **CheckOut**:  Checkout use case is _included_ use case not available by itself - checkout is part of making purchase.the separate CheckOut case diagram  is added. link:(added soon).
 
 (iv) **Client Registration**: Client Register use case allows customer to register on the web site, for example to get some coupons or be invited to private sales.
+***
+main user case diagram : https://github.com/KavachNetworks/Sudeep-UserCase-UML-Diagram/blob/master/main-user-case.mdj
+
+Download  main user case diagram :https://github.com/KavachNetworks/Sudeep-UserCase-UML-Diagram
+
