@@ -22,6 +22,14 @@ it is a normal user who will visit our our Website .In this it have two generati
 
 (iv) **Client Registration**: Client Register use case allows customer to register on the web site, for example to get some coupons or be invited to private sales.
 ***
+3. **Remaining part**
+
+(i) **Authentication**: it handel the user login procedure and also store new user signup deatils. it also handel updating items , new offer adding and also deal with payment side . this work is done by  backend team.
+
+(ii) **Identity Provider**: while ,sign up the browser offer a **"Remember Me"** option and **Single signup option (SSO)**.this done by external identity provider.
+
+(iii) **Credit Payment Service**:it deal with user verification of credit card detail through banks and provide with valid authentication when user buy product.
+***
 main user case diagram : https://github.com/KavachNetworks/Sudeep-UserCase-UML-Diagram/blob/master/main-user-case.mdj
 
 Download  main user case diagram :https://github.com/KavachNetworks/Sudeep-UserCase-UML-Diagram
